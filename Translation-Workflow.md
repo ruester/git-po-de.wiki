@@ -1,3 +1,21 @@
+## Install po-helper script
+```
+git checkout git-po/po-helper -- .
+git reset HEAD .
+```
+
+## Prepare po/de.po for translation
+```
+utils/po-helper.sh update po/de.po
+git commit -a -m "Update de.po for new translations"
+```
+
+## Check if everything was translated
+```
+rm po/core-de.po po/core.pot
+utils/po-helper check po/de.po
+```
+
 ## Finding untranslated messages in de.po
 ```
 pcregrep -nM 'msgstr ""\n\n' po/de.po
