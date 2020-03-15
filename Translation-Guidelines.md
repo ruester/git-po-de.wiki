@@ -5,12 +5,14 @@ This glossary is meant to be a guide for translating Git messages. That means it
 Basic repository objects:
 
 ```
-blob           = Blob
-tree           = Verzeichnis, Baum-Objekt (bevorzugt), "Tree"-Objekt
-submodule      = Submodul
-pack(noun)     = Pack-Datei
-pack(verb)     = Pack-Datei erstellen
-ancestor       = Vorgänger-Commit
+blob       = Blob
+tree       = Verzeichnis, Baum-Objekt (bevorzugt), "Tree"-Objekt
+tree file  = Tree-Datei
+tree entry = Tree-Eintrag   
+submodule  = Submodul
+pack(noun) = Pack-Datei
+pack(verb) = Pack-Datei erstellen
+ancestor   = Vorgänger-Commit
 ```
 
 Content in a repository:
@@ -119,9 +121,9 @@ your branch is behind       = Ihr Branch ist hinterher
 Moving data around:
 
 ```
-fetch = anfordern
-pull  = zusammenführen
-push  = versenden
+fetch   = anfordern
+pull    = zusammenführen / (der) Pull
+push    = versenden / (der) Push
 
 fast-forward     = vorspulen
 non-fast-forward = nicht vorspulen
@@ -164,17 +166,19 @@ diff               = Differenz
 delta              = Differenz (or Delta)
 patch              = Patch
 diffstat           = Diffstat
-hunk               = Block (maybe "Patch-Block")
+hunk               = Block / Patch-Block
 whitespace         = Whitespace
 ```
 
 Still being worked out:
 
 ```
-prune              = veraltete(n) Branch(es) entfernen
-checkout(verb)     = auschecken
-sparse checkout    = partieller Checkout
-git add            = hinzufügen
+prune           = veraltete(n) Branch(es) entfernen
+checkout(verb)  = auschecken
+sparse checkout = partieller Checkout
+git add         = hinzufügen
+
+pulling = Pullen
 
 merge conflict = Merge-Konflikt
 3-way merge    = 3-Wege-Merge
@@ -194,4 +198,7 @@ unregister = aus der Konfiguration austragen
 pathspec       = Pfadspezifikation
 pathspec magic = Pfadspezifikationsangabe
 graft          = künstlicher Vorgänger (graft)
+
+Backend = Backend
+disable = deaktivieren
 ```
