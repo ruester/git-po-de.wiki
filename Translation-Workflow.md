@@ -13,7 +13,7 @@ git commit --signoff -a -m "Update de.po for new translations"
 ## Check if everything was translated
 ```
 rm po/core-de.po po/core.pot
-./utils/po-helper check po/de.po
+./utils/po-helper.sh check po/de.po
 git commit --signoff -a -m "l10n: de.po: Update German translation"
 # squash both commits for pull request to git-l10n/git-po.git
 ```
