@@ -9,6 +9,7 @@ git reset HEAD .
 ```
 ./utils/po-helper.sh update po/de.po
 git commit --signoff -a -m "Update de.po for new translations"
+# start translating po/de.po
 ```
 
 ## Check if everything was translated
