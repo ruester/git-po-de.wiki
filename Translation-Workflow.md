@@ -1,5 +1,6 @@
 ## Install po-helper script
 ```
+# needed to be execute only once
 git checkout git-po/po-helper -- .
 git reset HEAD .
 ```
