@@ -106,7 +106,7 @@ The DAG:
 
 ```
 commit graph = Commit-Graph
-merge        = Merge
+merge        = (der) Merge
 ```
 
 References in relation to other references:
