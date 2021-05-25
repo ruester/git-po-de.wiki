@@ -6,7 +6,7 @@ Basic repository objects:
 
 ```
 blob       = Blob
-tree       = Verzeichnis, Baum-Objekt (bevorzugt), "Tree"-Objekt
+tree       = Verzeichnis, Baum-Objekt, Tree-Objekt
 tree file  = Tree-Datei
 tree entry = Tree-Eintrag   
 submodule  = Submodul
