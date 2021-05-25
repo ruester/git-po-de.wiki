@@ -73,7 +73,7 @@ replacement commit = Ersetzungs-Commit
 commit message     = Commit-Beschreibung
 
 stash(noun)       = der Stash
-stash(verb)       = "stash" benutzen
+stash(verb)       = "stash" benutzen / ein Stash-Merge durchführen / Commits zusammenführen
 unstash(verb)     = aus Stash zurückladen
 
 reference      = Referenz
