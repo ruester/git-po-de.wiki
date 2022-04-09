@@ -1,9 +1,6 @@
-## Install po-helper script
-```
-# needed to be execute only once
-git checkout git-po/po-helper -- .
-git reset HEAD .
-```
+## Requirements
+
+Install git-po-helper from https://github.com/git-l10n/git-po-helper
 
 ## Prepare po/de.po for translation
 ```
