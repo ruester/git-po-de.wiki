@@ -4,15 +4,14 @@ Install git-po-helper from https://github.com/git-l10n/git-po-helper
 
 ## Prepare po/de.po for translation
 ```
-./utils/po-helper.sh update po/de.po
+git-po-helper update po/de.po
 git commit --signoff -a -m "Update de.po for new translations"
 # start translating po/de.po
 ```
 
 ## Check if everything was translated
 ```
-rm po/core-de.po po/core.pot
-./utils/po-helper.sh check po/de.po
+git-po-helper check-po po/de.po
 git commit --signoff -a -m "l10n: de.po: Update German translation"
 # squash both commits for pull request to git-l10n/git-po.git
 ```
