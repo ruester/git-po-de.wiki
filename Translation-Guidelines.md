@@ -9,6 +9,7 @@ blob       = Blob
 tree       = Verzeichnis, Baum-Objekt, Tree-Objekt
 tree file  = Tree-Datei
 tree entry = Tree-Eintrag   
+tree-ish   = Commit-Referenz
 submodule  = Submodul
 pack(noun) = Pack-Datei
 pack(verb) = Pack-Datei erstellen
