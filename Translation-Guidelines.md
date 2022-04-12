@@ -163,7 +163,7 @@ bisecting          = bei einer binären Suche sein, binäre Suche durchführen
 Diff/patch related:
 
 ```
-diff               = Differenz
+diff               = (der) Diff
 delta              = Differenz (or Delta)
 patch              = Patch
 diffstat           = Diffstat
