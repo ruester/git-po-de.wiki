@@ -6,7 +6,7 @@ Basic repository objects:
 
 ```
 blob       = Blob
-tree       = Verzeichnis, Baum-Objekt, Tree-Objekt
+tree       = Tree, Verzeichnis, Baum-Objekt, Tree-Objekt (depends on context)
 tree file  = Tree-Datei
 tree entry = Tree-Eintrag   
 tree-ish   = Commit-Referenz
